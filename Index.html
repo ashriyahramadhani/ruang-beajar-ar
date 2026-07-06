@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ruang Belajar AR</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(270deg, #6F4E37, #A8E6CF, #FFA500);
+      background-size: 600% 600%;
+      animation: gradientMove 20s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientMove {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 50px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: bold;
+      background: linear-gradient(90deg, #ff0000, #00ff00, #0000ff, #ff00ff);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbow 6s linear infinite;
+    }
+
+    @keyframes rainbow {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin: 20px 0;
+      animation: slideUp 2s ease forwards;
+    }
+
+    @keyframes slideUp {
+      from {transform: translateY(30px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+
+    .highlight {
+      font-style: italic;
+      font-weight: bold;
+      color: #27ae60;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% {color: #27ae60;}
+      50% {color: #2ecc71;}
+      100% {color: #27ae60;}
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 25px;
+      background: #27ae60;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s ease, transform 0.3s ease;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #2ecc71;
+      transform: scale(1.1);
+    }
+
+    /* Tombol LinkedIn */
+    .linkedin-icon {
+      display: inline-block;
+      margin: 15px;
+      width: 50px;
+      height: 50px;
+      background: #0077b5;
+      border-radius: 50%;
+      position: relative;
+      transition: transform 0.3s ease;
+      animation: bounce 2s infinite;
+    }
+
+    .linkedin-icon:hover {
+      transform: scale(1.2);
+      background: #005582;
+    }
+
+    .linkedin-icon::before {
+      content: "in";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    @keyframes bounce {
+      0%, 100% {transform: translateY(0);}
+      50% {transform: translateY(-10px);}
+    }
+
+    /* Elemen pohon */
+    .farm {
+      position: fixed;
+      bottom: 0;
+      left: 20px;
+      height: 200px;
+      width: 150px;
+    }
+
+    .soil {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 40px;
+      background: #8B4513;
+    }
+
+    .tree {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 30px;
+      height: 80px;
+      background: #2c3e50;
+      border-radius: 10px;
+      animation: grow 5s ease-in-out infinite alternate;
+    }
+
+    .tree::before {
+      content: '';
+      position: absolute;
+      top: -50px;
+      left: -35px;
+      width: 100px;
+      height: 70px;
+      background: #27ae60;
+      border-radius: 50%;
+      animation: sway 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes grow {
+      from {height: 70px;}
+      to {height: 90px;}
+    }
+
+    @keyframes sway {
+      from {transform: rotate(-5deg);}
+      to {transform: rotate(5deg);}
+    }
+
+    /* Elemen coding di sisi kanan */
+    .coding {
+      position: fixed;
+      bottom: 0;
+      right: 20px;
+      font-size: 2em;
+      color: #fff;
+      animation: blinkCode 2s infinite;
+    }
+
+    @keyframes blinkCode {
+      0% {opacity: 0;}
+      50% {opacity: 1;}
+      100% {opacity: 0;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Ruang Belajar AR</h1>
+    <p>Selamat datang di ruang belajar saya!<br>
+    Saya, <strong>Ashriyah Ramadhani, S.P.</strong>, lulusan Agroteknologi Universitas Bangka Belitung, memiliki fokus pada pengembangan Smart Farming berbasis IoT. Dengan latar belakang pertanian modern, saya ingin mengajak Anda mengenal lebih dekat dunia pertanian cerdas yang memanfaatkan teknologi digital untuk meningkatkan efisiensi dan produktivitas.</p>
+
+    <p>Selain itu, saya percaya bahwa kunci dari <em> Smart Farming </em> adalah pemrograman. Oleh karena itu, saya berkomitmen untuk membagikan ilmu dasar coding kepada siapa saja yang ingin memahami bagaimana teknologi dapat mengubah cara kita bertani.</p>
+
+    <p>Melalui pengalaman saya dalam membangun sistem kontrol jarak jauh, saya akan menunjukkan bagaimana coding dapat digunakan untuk menciptakan solusi nyata di bidang pertanian. Mari bersama-sama kita wujudkan pertanian modern yang lebih efisien, berkelanjutan, dan inovatif.</p>
+
+    <p>Saya memiliki sertifikat resmi pemrograman yang bisa anda akses melalui tautan LinkedIn di halaman bawah.<p> 
+  
+
+    <p>Saya juga menyediakan layanan pembuatan website untuk kebutuhan personal maupun bisnis.</p>
+
+    <p>Hubungi saya melalui email: <a href="mailto:ruangbelajar.ar@gmail.com">ruangbelajar.ar@gmail.com</a></p>
+
+    <!-- Ikon LinkedIn -->
+    <a href="https://www.linkedin.com/in/ashriyah-r-41b730418?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="linkedin-icon"></a>
+  </div>
+
+  
